@@ -1,0 +1,136 @@
+{
+  "_id": {
+    "$oid": "68a33667289dae9862ba3929"
+  },
+  "version": "1.0",
+  "uuid": "41659a2f",
+  "brand": "Oneplus",
+  "modelName": "Oneplus HD1901",
+  "serial": "41659a2f",
+  "platform": "android",
+  "osVersion": "11",
+  "modelNumber": "HD1901",
+  "sdkVersion": [
+    "31",
+    "32"
+  ],
+  "deviceParameters": {
+    "controllerId": "mumbai-mac-spnlr",
+    "city": "Mumbai",
+    "country": "India",
+    "network": "Wi-Fi",
+    "mobile": "NA",
+    "liveLog": "",
+    "deviceStatus": "unavailable",
+    "status": "free",
+    "appiumPort": "4723",
+    "mjpegServerPort": "",
+    "systemPort": "",
+    "chromedriverPort": "",
+    "channelName": "C07J606JQ6P0",
+    "height": "1080",
+    "width": "488",
+    "wdaport": "8101",
+    "platformos": "mac",
+    "testType": "lr-interact",
+    "scheduleId": null,
+    "user": {
+      "email": null,
+      "username": null
+    },
+    "roboticArm": "",
+    "proxyIp": "10.190.26.107",
+    "proxyPort": 8650,
+    "deviceCategory": "mobile",
+    "mitmWebsocketPort": 8651,
+    "writeLock": false,
+    "testId": null,
+    "mitmWebsocketIp": "",
+    "useBroadcastStreaming": false,
+    "frameWebsocketIp": "",
+    "frameWebsocketPort": 9012,
+    "iosBroadcastAppId": "com.mozark.ScreenStreamerApp",
+    "webInspectorPort": 9008,
+    "webcamindex": "",
+    "screenSize": "488x1080",
+    "lastUpdatedTime": {
+      "$date": {
+        "$numberLong": "1757136901064"
+      }
+    }
+  },
+  "test_session_peripheral_config": {
+    "placeholders": {
+      "small-deskew-config": {
+        "should_deskew": true,
+        "transformation_config": {
+          "top_left": [
+            167,
+            131
+          ],
+          "top_right": [
+            1688,
+            132
+          ],
+          "bottom_left": [
+            166,
+            1002
+          ],
+          "bottom_right": [
+            1703,
+            989
+          ]
+        },
+        "out_height": 1080,
+        "out_width": 1920,
+        "flip_method": "none"
+      }
+    },
+    "devices": {
+      "ED1672A3": {
+        "platform": "WEBCAM",
+        "capabilities": [
+          {
+            "name": "WEBCAM_STREAM_CAPABILITY",
+            "instanceIdSuffix": "UA43AU7700KLXL",
+            "args": {
+              "channel_name": "UA43AU7700KLXL_media",
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          },
+          {
+            "name": "WEBCAM_RECORD_CAPABILITY",
+            "args": {
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          },
+          {
+            "name": "WEBCAM_SCREENSHOT_CAPABILITY",
+            "args": {
+              "screenshot_server_port": 3001,
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "logParameters": {
+    "serverIpAddress": "spnlr-logs.mozark.ai",
+    "serverUserName": "ubuntu",
+    "port": "10020",
+    "mitmPort": "",
+    "enableLiveDeviceLogs": true,
+    "enableLiveDeviceVideo": true
+  },
+  "kvsConfig": {
+    "enableMultiplePeerConnections": true,
+    "enableSeparateChannels": true
+  }
+}

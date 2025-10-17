@@ -1,0 +1,77 @@
+{
+  "_id": {
+    "$oid": "685a70134d4edc68f00c4179"
+  },
+  "uuid": "309PLMP334803",
+  "brand": "LG",
+  "modelName": "43UR7500 (2022)",
+  "serial": "309PLMP334803",
+  "platform": "TV",
+  "osVersion": "23.25.40",
+  "modelNumber": "43UR7500PSC",
+  "sdkVersion": [
+    "31",
+    "32"
+  ],
+  "deviceParameters": {
+    "controllerId": "mumbai-mac-spnlr",
+    "city": "Mumbai",
+    "country": "India",
+    "network": "WiFi",
+    "mobile": "NA",
+    "liveLog": "",
+    "deviceStatus": "free",
+    "appiumPort": "4733",
+    "mjpegServerPort": "1033",
+    "systemPort": "8233",
+    "chromedriverPort": "8033",
+    "channelName": "C07H70VRQ6NY",
+    "height": "1080",
+    "width": "1920",
+    "screenSize": "1920x1080",
+    "platformos": "mac",
+    "testType": "lr-interact",
+    "wdaport": "8133",
+    "webcamindex": "",
+    "scheduleId": null,
+    "proxyIp": "",
+    "proxyPort": "",
+    "roboticArm": "",
+    "deviceCategory": "tv",
+    "audioindex": "",
+    "interact-controller": {
+      "device-uuid": "RZCW11NGN7W",
+      "height": "1080",
+      "width": "488"
+    },
+    "user": {
+      "email": null,
+      "username": null
+    },
+    "writeLock": false,
+    "testId": null,
+    "shouldDeskew": false,
+    "webcamLookupType": "serial_id",
+    "webcamUnique": null,
+    "isDrmDevice": false,
+    "webInspectorPort": "9231",
+    "carrierInfo": "WiFi",
+    "lastUpdatedTime": {
+      "$date": {
+        "$numberLong": "1758019103101"
+      }
+    },
+    "status": "free"
+  },
+  "logParameters": {
+    "serverIpAddress": "spnlr-logs.mozark.ai",
+    "serverUserName": "ubuntu",
+    "port": "10033",
+    "mitmPort": "8333"
+  },
+  "kvsConfig": {
+    "enableMultiplePeerConnections": true,
+    "enableSeparateChannels": true
+  },
+  "version": "1.0"
+}

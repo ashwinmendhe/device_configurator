@@ -1,0 +1,57 @@
+{
+    "app-testing": {
+      "tenantName": "demo6",
+      "controllerId": "mumbai-nuc-demo6",
+      "backend_socketio_url": "ws://controller-bridge.mozark.ai:4008",
+      "interact_interface": {
+        "ip": "0.0.0.0",
+        "port": 1235
+      },
+      "getScheduleUpto": "00",
+      "idToken": "null",
+      "apiVersion": "v1",
+      "celery_port": "6379",
+      "basePath": "/Users/mozark/demo/deployment/v3.2.3.beta11.test1/mozark-cli-v3.2.3.beta11.test1/app-testing-controller-stack"
+    },
+    "app-testing-local": {
+      "baseApiUrl": "http://localhost:3000",
+      "localDeviceDb": "device.json",
+      "localTestScheduleDb": "schedule.json"
+    },
+    "paths": {
+      "bin": "bin/linux-release-v3.0.2.beta1",
+      "channel_handler": "",
+      "kvs_cert_path": "/Users/mozark/demo/cert.pem",
+      "wda_project_path": ""
+    },
+    "ios_port": {
+      "start": 5901,
+      "end": 5999
+    },
+    "AwsAccessDetails": {
+      "userPool": "ap-south-1_WLqHBiby0",
+      "clientId": "5odqs459n82dgnb63jmt26j30c",
+      "accountId": "351450525359",
+      "identityPoolId": "ap-south-1:ab89d439-8d87-4c93-a973-e987e5ae08bf",
+      "roleName": "service-role/streaming-channel-master",
+      "AWS_DEFAULT_REGION": "ap-south-1"
+    },
+    "Interact_Session": {
+      "session_limit": 1800,
+      "aws_session_token_timeout": 39600,
+      "free_status_check": 120,
+      "MIN_DELAY_BTW_SCRCPY_EXECUTIONS": 2,
+      "MIN_DELAY_BETWEEN_STUN_API_CALLS": 0
+    },
+    "controller_master": "G6BE101009C4",
+    "idle_timeout": 600000,
+    "idle_warning_timeout": 600,
+    "busy_timeout": 7200,
+    "ios_broadcast_stream_bundle": "com.mozark.ScreenStreamerApp",
+    "web_inspector_server": "34.93.159.18",
+    "api_url": "https://demo-api.mozark.ai/",
+    "device_update_url": "/testexecute/devices",
+    "generate_presigned_url": "/testexecute/generate-presigned-url",
+    "session_stop_url": "/tv/device/{device}/session/stop",
+    "session_status_url": "/analytics/tests/{sessionid}/info"
+  }

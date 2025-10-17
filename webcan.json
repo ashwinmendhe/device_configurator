@@ -1,0 +1,29 @@
+{
+  "_id": {
+    "$oid": "685a663de073dd174adb0956"
+  },
+  "uuid": "Logitech45937A6B",
+  "version": "new-arch-1.0",
+  "deviceId": "45937A6B",
+  "platform": "WEBCAM",
+  "camera": {
+    "id": "0x2620000046d085e",
+    "lookupType": "unique_id",
+    "dimensions": {
+      "height": 720,
+      "width": 1280
+    },
+    "id_old": "45937A6B",
+    "lookupType_old": "serial_id",
+    "videoBitrate": "2000"
+  },
+  "mic": {
+    "id": "AppleUSBAudioEngine:HiFimeDIY Audio:UR23 USB SPDIF Rx:2100000:2",
+    "lookupType": "unique_id",
+    "id_old": "2230000",
+    "lookupType_old": "serial_id"
+  },
+  "deviceParameters": {
+    "controllerId": "mumbai-mac-spnlr"
+  }
+}

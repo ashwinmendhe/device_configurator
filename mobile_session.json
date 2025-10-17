@@ -1,0 +1,48 @@
+{
+  "uuid": "ios_00008120-0018551C1ABBA01E-all",
+  "type": "session-definition",
+  "deviceParameters": {
+    "testType": "mobile-interact"
+  },
+  "brand": "Apple",
+  "sessionTypeId": "00008120-0018551C1ABBA01E",
+  "name": "iPhone 15",
+  "statusDeviceId": "00008120-0018551C1ABBA01E",
+  "sessionConfig": {
+    "devices": {
+      "00008120-0018551C1ABBA01E": {
+        "platform": "IOS",
+        "capabilities": [
+          {
+            "name": "IOS_DEVICE_LOGGER_CAPABILITY"
+          },
+          {
+            "name": "IOS_INTERACTIONS_CAPABILITY"
+          },
+          {
+            "name": "IOS_STREAM_CAPABILITY",
+            "args": {
+              "shouldUseBroadcast": false
+            }
+          },
+          {
+            "name": "IOS_APP_MANAGEMENT_CAPABILITY"
+          },
+          {
+            "name": "IOS_RECORD_CAPABILITY",
+            "args": {
+              "shouldUseBroadcast": false
+            }
+          },
+          {
+            "name": "IOS_APP_PROFILING_CAPABILITY"
+          },
+          {
+            "name": "IOS_NETWORK_LOGGER_CAPABILITY"
+          }
+        ]
+      }
+    }
+  },
+  "controllerId": "gurgaon-mac5-hotstar"
+}

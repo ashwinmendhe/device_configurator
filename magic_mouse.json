@@ -1,0 +1,99 @@
+{
+  "_id": {
+    "$oid": "6870dd1e4d46a25d922c6df1"
+  },
+  "type": "session-definition",
+  "deviceParameters": {
+    "testType": "mobile-interact"
+  },
+  "brand": "Samsung",
+  "sessionTypeId": "RFCW10EPEKZ",
+  "name": "Samsung A53_2 NUC-1 (Magic)",
+  "statusDeviceId": "RFCW10EPEKZ",
+  "sessionConfig": {
+    "placeholders": {
+      "small-deskew-config": {
+        "should_deskew": true,
+        "transformation_config": {
+          "top_left": [
+            776,
+            512
+          ],
+          "top_right": [
+            3070,
+            464
+          ],
+          "bottom_left": [
+            764,
+            1570
+          ],
+          "bottom_right": [
+            3152,
+            1496
+          ]
+        },
+        "out_height": 3840,
+        "out_width": 1728,
+        "flip_method": "counterclockwise"
+      }
+    },
+    "devices": {
+      "RFCW10EPEKZ": {
+        "platform": "ANDROID",
+        "capabilities": [
+          {
+            "name": "ANDROID_DEVICE_LOGGER_CAPABILITY"
+          },
+          {
+            "name": "ANDROID_STREAM_RECORD_CAPABILITY"
+          }
+        ]
+      },
+      "MZ-BLE-VMK-049": {
+        "platform": "BLE",
+        "capabilities": [
+          {
+            "name": "BLE_MOUSE_CAPABILITY",
+            "args": {
+              "product_id": "MZ-BLE-VMK-049-v1.2.1",
+              "channel_name": "RFCW10EPEKZ_interactions"
+            }
+          }
+        ]
+      },
+      "usb-hd-camera2-nuc1": {
+        "platform": "WEBCAM",
+        "capabilities": [
+          {
+            "name": "WEBCAM_STREAM_CAPABILITY",
+            "args": {
+              "channel_name": "RFCW10EPEKZ_media",
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          },
+          {
+            "name": "WEBCAM_RECORD_CAPABILITY",
+            "args": {
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          },
+          {
+            "name": "WEBCAM_SCREENSHOT_CAPABILITY",
+            "args": {
+              "screenshot_server_port": 3002,
+              "capture_interval": 30,
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "controllerId": "thailand-nuc1-uob"
+}

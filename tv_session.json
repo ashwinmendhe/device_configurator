@@ -1,0 +1,88 @@
+{
+  "_id": {
+    "$oid": "68a3357f289dae9862ba3926"
+  },
+  "uuid": "webos_UA43AU7700KLXL-android_41659a2f-LogitechED1672A3",
+  "type": "session-definition",
+  "deviceParameters": {
+    "testType": "lr-interact",
+    "interact-controller": {
+      "device-uuid": "41659a2f",
+      "height": "1080",
+      "width": "488"
+    }
+  },
+  "brand": "Samsung",
+  "sessionTypeId": "UA43AU7700KLXL",
+  "name": "UA43AU7700 (2023)",
+  "statusDeviceId": "UA43AU7700KLXL",
+  "sessionConfig": {
+    "placeholders": {
+      "small-deskew-config": {
+        "deskew_config": {
+          "should_deskew": true,
+          "transformation_config": {
+            "top_left": [
+              129,
+              40
+            ],
+            "top_right": [
+              1167,
+              39
+            ],
+            "bottom_left": [
+              99,
+              636
+            ],
+            "bottom_right": [
+              1184,
+              643
+            ]
+          },
+          "out_height": 720,
+          "out_width": 1280
+        }
+      }
+    },
+    "devices": {
+      "UA43AU7700KLXL": {
+        "platform": "TIZEN",
+        "capabilities": [
+          {
+            "name": "TIZEN_APP_MANAGEMENT_CAPABILITY"
+          }
+        ]
+      },
+      "41659a2f": {
+        "platform": "ANDROID",
+        "capabilities": [
+          {
+            "name": "ANDROID_INTERACTIONS_CAPABILITY"
+          },
+          {
+            "name": "ANDROID_STREAM_CAPABILITY"
+          }
+        ]
+      },
+      "ED1672A3": {
+        "platform": "WEBCAM",
+        "capabilities": [
+          {
+            "name": "WEBCAM_STREAM_CAPABILITY",
+            "args": {
+              "$placeholder": "small-deskew-config",
+              "channel_name": "UA43AU7700KLXL_media"
+            }
+          },
+          {
+            "name": "WEBCAM_RECORD_CAPABILITY",
+            "args": {
+              "$placeholder": "small-deskew-config"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "controllerId": "mumbai-mac-spnlr"
+}
